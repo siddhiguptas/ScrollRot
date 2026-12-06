@@ -1,0 +1,177 @@
+{
+  "version": 3,
+  "notes": "Structural, semantic, and href-based selectors only. Zero obfuscated class names and zero localized aria-labels.",
+  "sites": {
+    "instagram.com": {
+      "reelsNav": ["a[href='/reels/']", "a[href^='/reels']", "nav a[href*='/reels']"],
+      "reelsFeed": [
+        "html[data-sr-route='reels-feed'] main[role='main']",
+        "html[data-sr-route='reels-feed'] section > main"
+      ],
+      "exploreNav": ["a[href='/explore/']", "a[href^='/explore']", "nav a[href*='/explore']"],
+      "exploreFeed": [
+        "html[data-sr-route='explore'] main[role='main']",
+        "html[data-sr-route='explore'] section > main"
+      ],
+      "homeFeed": [
+        "html[data-sr-route='home'] main[role='main'] div:has(> article)",
+        "html[data-sr-route='home'] main[role='main'] section > div:has(article)",
+        "html[data-sr-route='home'] main[role='main'] article"
+      ],
+      "suggestedPosts": [
+        "html[data-sr-route='home'] main[role='main'] article:has(a[href*='/reel/'])",
+        "html[data-sr-route='home'] main[role='main'] div[data-sr-suggested='true']"
+      ],
+      "permalinkSuggestions": [
+        "html[data-sr-route='permalink'] main[role='main'] div:has(> a[href^='/reel/']):not(:has(video))",
+        "html[data-sr-route='permalink'] main[role='main'] ul:has(a[href*='/reel/'])",
+        "html[data-sr-route='permalink'] main[role='main'] section ~ div:has(a[href*='/p/'])"
+      ],
+      "permalinkVideo": ["main[role='main'] article video", "main[role='main'] video"]
+    },
+    "youtube.com": {
+      "shortsNav": [
+        "ytd-guide-entry-renderer:has(a[href^='/shorts'])",
+        "ytd-mini-guide-entry-renderer:has(a[href^='/shorts'])",
+        "ytm-pivot-bar-item-renderer:has(a[href^='/shorts'])",
+        "a[href^='/shorts']"
+      ],
+      "shortsShelf": [
+        "ytd-reel-shelf-renderer",
+        "ytd-rich-shelf-renderer[is-shorts]",
+        "ytd-rich-section-renderer:has(ytd-reel-shelf-renderer)",
+        "ytd-rich-section-renderer:has(a[href^='/shorts/'])",
+        "ytd-rich-item-renderer:has(a[href^='/shorts/'])",
+        "ytd-video-renderer:has(a[href^='/shorts/'])",
+        "ytd-grid-video-renderer:has(a[href^='/shorts/'])",
+        "ytm-reel-shelf-renderer",
+        "ytm-rich-section-renderer:has(a[href^='/shorts/'])",
+        "ytm-video-with-context-renderer:has(a[href^='/shorts/'])"
+      ],
+      "homeFeed": [
+        "ytd-browse[page-subtype='home'] #contents",
+        "ytd-browse[page-subtype='home'] ytd-rich-grid-renderer",
+        "html[data-sr-route='home'] ytm-browse ytm-rich-grid-renderer"
+      ],
+      "upNextSidebar": [
+        "ytd-watch-flexy #secondary #related",
+        "ytd-watch-flexy ytd-watch-next-secondary-results-renderer",
+        "ytm-watch ytm-item-section-renderer[section-identifier='related-items']",
+        "ytm-single-column-watch-next-results-renderer ytm-item-section-renderer:has(ytm-video-with-context-renderer)"
+      ],
+      "endScreen": [
+        ".ytp-ce-element",
+        ".ytp-endscreen-content",
+        ".ytp-autonav-endscreen-countdown-overlay",
+        ".html5-endscreen"
+      ],
+      "comments": [
+        "ytd-comments#comments",
+        "#comments",
+        "ytm-comment-section-renderer",
+        "ytm-comments-entry-point-header-renderer"
+      ],
+      "permalinkVideo": ["ytd-watch-flexy video.html5-main-video", "ytm-watch video", "video"]
+    },
+    "tiktok.com": {
+      "forYouNav": ["a[href='/foryou']", "a[href^='/foryou']", "nav a[href='/']"],
+      "exploreNav": ["a[href='/explore']", "a[href^='/explore']", "a[href^='/live']"],
+      "forYouFeed": [
+        "html[data-sr-route='home'] main",
+        "html[data-sr-route='foryou'] main",
+        "[data-e2e='recommend-list-item-container']",
+        "[data-e2e='feed-video']"
+      ],
+      "exploreFeed": ["html[data-sr-route='explore'] main", "[data-e2e='explore-item-list']"],
+      "permalinkSuggestions": [
+        "[data-e2e='detail-recommend-list']",
+        "[data-e2e='related-videos']",
+        "html[data-sr-route='permalink'] aside a[href*='/video/']"
+      ],
+      "permalinkVideo": ["[data-e2e='browse-video'] video", "main video"]
+    },
+    "x.com": {
+      "forYouTab": [
+        "html[data-sr-route='home'] main [role='tablist'] > div[role='presentation']:first-child",
+        "html[data-sr-route='home'] main [role='tablist'] > [role='presentation']:first-child",
+        "html[data-sr-route='home'] [data-testid='primaryColumn'] [role='tablist'] > div[role='presentation']:first-child",
+        "html[data-sr-route='home'] [data-testid='primaryColumn'] [role='tablist'] > div:first-child:has([role='tab'])"
+      ],
+      "forYouFeed": [
+        "html[data-sr-route='home'] main [role='tablist']:has(> [role='presentation']:first-child [role='tab'][aria-selected='true']) ~ section",
+        "html[data-sr-route='home'] main [role='tablist']:has(> div:first-child [role='tab'][aria-selected='true']) ~ section",
+        "html[data-sr-route='home'] [data-testid='primaryColumn']:has([role='tablist'] > [role='presentation']:first-child [role='tab'][aria-selected='true']) section",
+        "html[data-sr-route='home'] [data-testid='primaryColumn']:has([role='tablist'] > div:first-child [role='tab'][aria-selected='true']) section",
+        "html[data-sr-route='explore'] main [data-testid='primaryColumn'] section"
+      ],
+      "trendingSidebar": [
+        "[data-testid='sidebarColumn'] [data-testid='trend']",
+        "[data-testid='sidebarColumn'] section:has([data-testid='trend'])",
+        "[data-testid='sidebarColumn'] section:has(a[href*='/explore'])",
+        "[data-testid='sidebarColumn'] div:has(> section [data-testid='trend'])",
+        "a[href='/explore']"
+      ],
+      "whoToFollowSidebar": [
+        "[data-testid='sidebarColumn'] aside",
+        "[data-testid='sidebarColumn'] div:has(> aside)",
+        "[data-testid='sidebarColumn'] [data-testid='UserCell']"
+      ],
+      "permalinkVideo": ["article [data-testid='videoComponent'] video", "main video"]
+    },
+    "reddit.com": {
+      "navTraps": [
+        "a[href='/r/popular']",
+        "a[href^='/r/popular/']",
+        "a[href='/r/all']",
+        "a[href^='/r/all/']",
+        ".side .trending-subreddits",
+        "reddit-recent-pages",
+        "left-nav-top-section"
+      ],
+      "homeFeed": [
+        "html[data-sr-route='home'] shreddit-feed",
+        "html[data-sr-route='home'] main faceplate-batch",
+        "html[data-sr-route='home'] #siteTable",
+        "html[data-sr-route='home'] body.listing-page .content[role='main'] > .spacer"
+      ],
+      "popularAndAll": [
+        "html[data-sr-route='popular'] shreddit-feed",
+        "html[data-sr-route='all'] shreddit-feed",
+        "html[data-sr-route='popular'] #siteTable",
+        "html[data-sr-route='all'] #siteTable"
+      ],
+      "permalinkVideo": ["shreddit-player", "video"]
+    },
+    "linkedin.com": {
+      "homeFeed": [
+        "html[data-sr-route='home'] main [data-finite-scroll-hotkey-context='FEED']",
+        "html[data-sr-route='home'] main .feed-shared-update-v2",
+        "html[data-sr-route='home'] main div:has(> .feed-shared-update-v2)",
+        "html[data-sr-route='home'] main.scaffold-layout__main > div:last-child"
+      ],
+      "newsSidebar": [
+        "html[data-sr-route='home'] aside.scaffold-layout__aside",
+        "html[data-sr-route='home'] [data-view-name='news-module']"
+      ],
+      "permalinkVideo": ["main video"]
+    },
+    "facebook.com": {
+      "reelsNav": [
+        "a[href='/reel']",
+        "a[href^='/reel/']",
+        "a[href='/reels']",
+        "a[href^='/reels/']"
+      ],
+      "reelsFeed": [
+        "html[data-sr-route='reels-feed'] div[role='main']",
+        "html[data-sr-route='reels-feed'] main"
+      ],
+      "reelsShelf": [
+        "div[role='main'] div:has(> a[href*='/reel/']):not(:has(form))",
+        "div[role='article']:has(a[href*='/reel/'])",
+        "[data-pagelet*='Reels']"
+      ],
+      "permalinkVideo": ["div[role='main'] video", "video"]
+    }
+  }
+}

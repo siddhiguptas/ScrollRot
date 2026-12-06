@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "chk-g-01",
+    "stage": "checkin",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "minMins": 5,
+    "text": "Hey, {mins} min in. Still having fun, or did autopilot take over?",
+    "vars": ["mins"],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "chk-g-02",
+    "stage": "checkin",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Tiny pause: what were you here for again?",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "chk-g-03",
+    "stage": "checkin",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Quick vibe check 🌿 is this helping or just happening?",
+    "vars": [],
+    "exit": "Take a glass of water"
+  },
+  {
+    "id": "chk-g-04",
+    "stage": "checkin",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Checking in kindly — ready to wrap up {site} after this one?",
+    "vars": ["site"],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "chk-g-05",
+    "stage": "checkin",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Notice your shoulders. Drop them, breathe, and check if you still want to be here.",
+    "vars": [],
+    "exit": "2-minute stretch"
+  },
+  {
+    "id": "chk-g-06",
+    "stage": "checkin",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "work",
+    "text": "Gentle nudge: anything waiting on your desk before you sink further into {site}?",
+    "vars": ["site"],
+    "exit": "Back to your top goal"
+  },
+  {
+    "id": "chk-g-07",
+    "stage": "checkin",
+    "tone": "gentle",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Hey, {mins} min ho gaye. Break lena hai ya wapas kaam pe chalein?",
+    "vars": ["mins"],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "chk-g-08",
+    "stage": "checkin",
+    "tone": "gentle",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Pyaar se pooch raha hoon: kaam ho gaya ho toh tab band kar dein?",
+    "vars": [],
+    "exit": "Take a short walk"
+  },
+
+  {
+    "id": "chk-r-01",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "minMins": 5,
+    "text": "{mins} minutes in. The algorithm is thriving. You're… present.",
+    "vars": ["mins"],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "chk-r-02",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "minMins": 10,
+    "text": "You've seen {reels} reels. 4 of them were the same pasta. 🍝",
+    "vars": ["reels"],
+    "exit": "Go make real food"
+  },
+  {
+    "id": "chk-r-03",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Plot twist: you opened {site} for one thing. It wasn't this.",
+    "vars": ["site"],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "chk-r-04",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Your thumb has been working harder than you today.",
+    "vars": [],
+    "exit": "Give your thumb a break"
+  },
+  {
+    "id": "chk-r-05",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "minMins": 5,
+    "text": "5-minute check-in: {site} still hasn't run out of videos, shocking.",
+    "vars": ["site"],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "chk-r-06",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "The feed does not have an ending. You have to supply the ending.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "chk-r-07",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "work",
+    "text": "Plot check: wasn't there something on your calendar?",
+    "vars": [],
+    "exit": "Switch to your work tab"
+  },
+  {
+    "id": "chk-r-08",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "work",
+    "text": "Your future self is on a different tab. Go join them.",
+    "vars": [],
+    "exit": "Open your main task"
+  },
+  {
+    "id": "chk-r-09",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "{mins} minute ho gaye. Scroll tu kar raha hai, ya scroll tujhe?",
+    "vars": ["mins"],
+    "exit": "Tab band kar"
+  },
+  {
+    "id": "chk-r-10",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Ek second ruk. Yahan kaam kya tha tera?",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "chk-r-11",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "{reels} reels ho gaye. Ek bhi yaad hai? Exactly.",
+    "vars": ["reels"],
+    "exit": "Paani pee le"
+  },
+  {
+    "id": "chk-r-12",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Bas ek aur reel bolke 15 minute nikal jaate hain, boss.",
+    "vars": [],
+    "exit": "Take a short walk"
+  },
+
+  {
+    "id": "chk-n-01",
+    "stage": "checkin",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "{mins} minutes gone to autoplay. What exactly are we waiting for?",
+    "vars": ["mins"],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "chk-n-02",
+    "stage": "checkin",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "The feed's KPI is stealing your afternoon. Right now it's winning.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "chk-n-03",
+    "stage": "checkin",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "{reels} clips in and zero value extracted. Pull the plug.",
+    "vars": ["reels"],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "chk-n-04",
+    "stage": "checkin",
+    "tone": "nomercy",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Seedha bolun? Yeh {site} tera time kha raha hai.",
+    "vars": ["site"],
+    "exit": "Tab band kar"
+  },
+
+  {
+    "id": "chk-m-01",
+    "stage": "checkin",
+    "tone": "monk",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "{mins}m elapsed on {site}. Notice the pull.",
+    "vars": ["mins", "site"],
+    "exit": "Close tab"
+  },
+  {
+    "id": "chk-m-02",
+    "stage": "checkin",
+    "tone": "monk",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "One breath. Return to what matters.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "chk-m-03",
+    "stage": "checkin",
+    "tone": "monk",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Stillness beats noise. {mins}m used.",
+    "vars": ["mins"],
+    "exit": "Step away"
+  },
+  {
+    "id": "chk-m-04",
+    "stage": "checkin",
+    "tone": "monk",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Shant mann. {mins}m ho gaye. Ab wapas.",
+    "vars": ["mins"],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "mid-g-01",
+    "stage": "mid",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "You've been here {mins} min. A glass of water and a stretch would feel great right now.",
+    "vars": ["mins"],
+    "exit": "Grab water & stretch"
+  },
+  {
+    "id": "mid-g-02",
+    "stage": "mid",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Your future self says: 'thanks for the break reminder, we'll take it from here.'",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "mid-g-03",
+    "stage": "mid",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "You've scrolled ~{metres}m so far. A 2-minute walk will feel way better than the next video.",
+    "vars": ["metres"],
+    "exit": "Take a 2-min walk"
+  },
+  {
+    "id": "mid-g-04",
+    "stage": "mid",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Friendly pause: text one friend instead of watching strangers' highlights.",
+    "vars": [],
+    "exit": "Text one friend"
+  },
+  {
+    "id": "mid-g-05",
+    "stage": "mid",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "after_1am",
+    "text": "It's {hour}. Sleep is undefeated. 🛏️",
+    "vars": ["hour"],
+    "exit": "Close tab & rest"
+  },
+  {
+    "id": "mid-g-06",
+    "stage": "mid",
+    "tone": "gentle",
+    "lang": "hinglish",
+    "timeOfDay": "after_1am",
+    "text": "{hour} baj gaye hain. Neend ko bhi kuch izzat de.",
+    "vars": ["hour"],
+    "exit": "So ja, boss"
+  },
+  {
+    "id": "mid-g-07",
+    "stage": "mid",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "late_night",
+    "text": "It's late. The reels will still be there tomorrow, sadly.",
+    "vars": [],
+    "exit": "Wind down for sleep"
+  },
+  {
+    "id": "mid-g-08",
+    "stage": "mid",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "morning",
+    "text": "Early bird or still up? Either way, water and a stretch.",
+    "vars": [],
+    "exit": "Drink water & stretch"
+  },
+  {
+    "id": "mid-g-09",
+    "stage": "mid",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "after_1am",
+    "text": "Late night scrolling rarely ends with feeling rested. Let's call it a night.",
+    "vars": [],
+    "exit": "Close tab & sleep"
+  },
+  {
+    "id": "mid-g-10",
+    "stage": "mid",
+    "tone": "gentle",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "{mins} minute ho gaye. Thoda paani pee le aur aankhon ko aaram de.",
+    "vars": ["mins"],
+    "exit": "Take a quick break"
+  },
+
+  {
+    "id": "mid-r-01",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "You've scrolled {metres}m. That's about one {landmark}. Impressive, but you could have just visited it.",
+    "vars": ["metres", "landmark"],
+    "exit": "Go take a walk"
+  },
+  {
+    "id": "mid-r-02",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "minMins": 30,
+    "text": "In {mins} minutes you could've made real chai, learned 3 git commands, or called your mom.",
+    "vars": ["mins"],
+    "exit": "Go make chai or call home"
+  },
+  {
+    "id": "mid-r-03",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "{reels} reels deep and the only thing you've learned is that gas station sandwiches have a rating system.",
+    "vars": ["reels"],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "mid-r-04",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "minMins": 20,
+    "text": "The algorithm has your attention. Does it at least ask how you're doing?",
+    "vars": [],
+    "exit": "Text a real friend"
+  },
+  {
+    "id": "mid-r-05",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "This is not research. This is a very expensive hobby.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "mid-r-06",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Fun fact: nobody has ever said 'I'm so glad I watched another 40 minutes of that.'",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "mid-r-07",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "minMins": 60,
+    "text": "Your thumb ran {metres} metres — it deserves a medal, and you deserve a walk.",
+    "vars": ["metres"],
+    "exit": "Take a real walk"
+  },
+  {
+    "id": "mid-r-08",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "minMins": 20,
+    "text": "20+ minutes in: the recommendation engine is popping champagne right now.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "mid-r-09",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "You came for a snack-sized break and stayed for a 6-course algorithmic buffet.",
+    "vars": [],
+    "exit": "Step away from screen"
+  },
+  {
+    "id": "mid-r-10",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "late_night",
+    "text": "It's late. The reels will still be there tomorrow, sadly.",
+    "vars": [],
+    "exit": "Go to sleep"
+  },
+  {
+    "id": "mid-r-11",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Algorithm ne apna kaam kar liya. Ab tu bhi kar le.",
+    "vars": [],
+    "exit": "Apna kaam kar"
+  },
+  {
+    "id": "mid-r-12",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "{metres} metre scroll kar diya. Itna toh morning walk mein ho jaata. 🚶",
+    "vars": ["metres"],
+    "exit": "Walk pe jaa"
+  },
+  {
+    "id": "mid-r-13",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "minMins": 30,
+    "text": "Chai thandi ho gayi hogi. Aur plans bhi.",
+    "vars": [],
+    "exit": "Chai bana le"
+  },
+  {
+    "id": "mid-r-14",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Reel dekhne ka naya record? Nahi? Phir bhi, ruk ja.",
+    "vars": [],
+    "exit": "Tab band kar"
+  },
+  {
+    "id": "mid-r-15",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Bhai {landmark} jitna scroll kar liya, par zindagi wahin ki wahin hai.",
+    "vars": ["landmark"],
+    "exit": "Close the tab"
+  },
+
+  {
+    "id": "mid-n-01",
+    "stage": "mid",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "{mins} minutes rented to an ad-supported slot machine. End the session.",
+    "vars": ["mins"],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "mid-n-02",
+    "stage": "mid",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "If someone paid you minimum wage to scroll {metres}m, even they'd fire the feed.",
+    "vars": ["metres"],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "mid-n-03",
+    "stage": "mid",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "You're feeding the engagement graph while your to-do list collects dust.",
+    "vars": [],
+    "exit": "Return to your goal"
+  },
+  {
+    "id": "mid-n-04",
+    "stage": "mid",
+    "tone": "nomercy",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "{mins} minute barbad. Algorithm ka bonus ban gaya, tera kya bana?",
+    "vars": ["mins"],
+    "exit": "Tab band kar"
+  },
+
+  {
+    "id": "mid-m-01",
+    "stage": "mid",
+    "tone": "monk",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "{mins}m on {site}. Attention is finite. Reclaim it.",
+    "vars": ["mins", "site"],
+    "exit": "Close tab"
+  },
+  {
+    "id": "mid-m-02",
+    "stage": "mid",
+    "tone": "monk",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "{metres}m scrolled. Pause. Choose intentionally.",
+    "vars": ["metres"],
+    "exit": "Step away"
+  },
+  {
+    "id": "mid-m-03",
+    "stage": "mid",
+    "tone": "monk",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "{mins}m beete. Dhyan wapas lao.",
+    "vars": ["mins"],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "wlt-r-01",
+    "stage": "wilting",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Colour's leaving. Funny how the fun leaves with it. 🎨",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "wlt-r-02",
+    "stage": "wilting",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Everything looks a bit grey. So does the content, honestly.",
+    "vars": [],
+    "exit": "Take a walk outside"
+  },
+  {
+    "id": "wlt-r-03",
+    "stage": "wilting",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Dopamine is being rationed. Please enjoy responsibly.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "wlt-r-04",
+    "stage": "wilting",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Starting to droop. 60% of today's budget has evaporated into {site}.",
+    "vars": ["site"],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "wlt-r-05",
+    "stage": "wilting",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Rang ud gaya. Ab yeh feed bhi ek sarkari form jaisa lag raha hai.",
+    "vars": [],
+    "exit": "Tab band kar"
+  },
+  {
+    "id": "wlt-r-06",
+    "stage": "wilting",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Colour drain shuru. Feed bhi thak gayi, tu bhi break le.",
+    "vars": [],
+    "exit": "Paani pee le"
+  },
+  {
+    "id": "wlt-g-01",
+    "stage": "wilting",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Starting to wilt 🥀 — you've crossed 60% of your budget. Want to wrap up smoothly?",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "wlt-g-02",
+    "stage": "wilting",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Colors are fading gently as a reminder to save energy for real life.",
+    "vars": [],
+    "exit": "Take a stretch"
+  },
+  {
+    "id": "wlt-n-01",
+    "stage": "wilting",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "60% budget torched. Even the pixels are losing the will to render.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "wlt-m-01",
+    "stage": "wilting",
+    "tone": "monk",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Wilting stage. Colour recedes; clarity returns when you close.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "brn-r-01",
+    "stage": "brown",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Scrolling feels heavy? That's the point. Imagine how your brain feels. 🪨",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "brn-r-02",
+    "stage": "brown",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "We added gravity. You're welcome.",
+    "vars": [],
+    "exit": "Step outside"
+  },
+  {
+    "id": "brn-r-03",
+    "stage": "brown",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Your scroll has a new gym membership.",
+    "vars": [],
+    "exit": "Do a 2-min stretch"
+  },
+  {
+    "id": "brn-r-04",
+    "stage": "brown",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Getting spotty. 🍌 85% gone — land this plane before 100%.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "brn-r-05",
+    "stage": "brown",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Scroll bhaari lag raha hai na? Ab dimaag ka bhi yahi haal hai.",
+    "vars": [],
+    "exit": "Tab band kar"
+  },
+  {
+    "id": "brn-r-06",
+    "stage": "brown",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Kela kaala pad raha hai 🍌 — budget khatam hone wala hai.",
+    "vars": [],
+    "exit": "Chai break le"
+  },
+  {
+    "id": "brn-g-01",
+    "stage": "brown",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Almost at your limit — adding gentle drag so ending the session feels easier.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "brn-g-02",
+    "stage": "brown",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Last 15% of today's budget. Finish this thought and text a friend.",
+    "vars": [],
+    "exit": "Text one friend"
+  },
+  {
+    "id": "brn-n-01",
+    "stage": "brown",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "85% gone. The feed is molasses now because nothing left here is worth your speed.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "brn-m-01",
+    "stage": "brown",
+    "tone": "monk",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Brown stage. Friction added. Conclude cleanly.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "rot-g-01",
+    "stage": "rotten",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Time's up. You did great today. Ready to close the tab?",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "rot-g-02",
+    "stage": "rotten",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "That's your budget. Go do something your future self will thank you for.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "rot-g-03",
+    "stage": "rotten",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "after_1am",
+    "text": "It's {hour}. Your budget is done and your pillow is waiting. Goodnight.",
+    "vars": ["hour"],
+    "exit": "Close tab & rest"
+  },
+  {
+    "id": "rot-g-04",
+    "stage": "rotten",
+    "tone": "gentle",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Aaj ka budget poora hua. Pyaar se tab band karein? 🌱",
+    "vars": [],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "rot-r-01",
+    "stage": "rotten",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Your {site} has rotted. 🍌 Your plans are still fresh. Go.",
+    "vars": ["site"],
+    "exit": "Close tab"
+  },
+  {
+    "id": "rot-r-02",
+    "stage": "rotten",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Budget gone. Dignity intact. Close the tab and keep it that way.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "rot-r-03",
+    "stage": "rotten",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Congrats, you have officially exhausted {site}. Nothing new will be found, I promise.",
+    "vars": ["site"],
+    "exit": "Close tab"
+  },
+  {
+    "id": "rot-r-04",
+    "stage": "rotten",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Past due date. 🧟 Leave the banana on the counter and walk away.",
+    "vars": [],
+    "exit": "Take a short walk"
+  },
+  {
+    "id": "rot-r-05",
+    "stage": "rotten",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Budget khatam. Ab {site} ko aur mat sata. Tab band kar. 🍌",
+    "vars": ["site"],
+    "exit": "Close tab"
+  },
+  {
+    "id": "rot-r-06",
+    "stage": "rotten",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Time up. Ab kuch asli kaam kar, maa bhi khush ho jayengi.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "rot-n-01",
+    "stage": "rotten",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "You've scrolled {metres}m and remembered nothing. Close it.",
+    "vars": ["metres"],
+    "exit": "Close tab"
+  },
+  {
+    "id": "rot-n-02",
+    "stage": "rotten",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "This was not a break. This was a hostage situation and you handed over the keys.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "rot-n-03",
+    "stage": "rotten",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "{mins} minutes. Gone. Same time you'd have spent on the thing you keep saying you'll start.",
+    "vars": ["mins"],
+    "exit": "Close tab"
+  },
+  {
+    "id": "rot-n-04",
+    "stage": "rotten",
+    "tone": "nomercy",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "{mins} minute gaye. Koi regret collection bana raha hai kya? Band kar.",
+    "vars": ["mins"],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "rot-m-01",
+    "stage": "rotten",
+    "tone": "monk",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Budget complete. Step away calmly.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "rot-m-02",
+    "stage": "rotten",
+    "tone": "monk",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "100% reached. Return to silence.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "cmp-r-01",
+    "stage": "compost",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "RIP your afternoon. Repeated overrides turned {site} into compost. 🪦",
+    "vars": ["site"],
+    "exit": "Close tab"
+  },
+  {
+    "id": "cmp-r-02",
+    "stage": "compost",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "We're officially in Compost territory. Even Rotty packed his bags.",
+    "vars": [],
+    "exit": "Take a walk"
+  },
+  {
+    "id": "cmp-r-03",
+    "stage": "compost",
+    "tone": "hinglish",
+    "timeOfDay": "any",
+    "text": "Compost level unlocked 🪦 — aaj ke saare extensions khatam hone wale hain.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "cmp-g-01",
+    "stage": "compost",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Multiple extensions today. No guilt — just a warm nudge to close the tab now.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "cmp-n-01",
+    "stage": "compost",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Compost mode. The algorithm owns this hour unless you close the tab right now.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "cmp-m-01",
+    "stage": "compost",
+    "tone": "monk",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Repeated extensions. Let go.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "frs-r-01",
+    "stage": "fresh",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Crisp. Enjoy. Keep it intentional.",
+    "vars": [],
+    "exit": "Close when done"
+  },
+  {
+    "id": "frs-g-01",
+    "stage": "fresh",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Fresh budget 🥬 — browse with a purpose and protect your peace.",
+    "vars": [],
+    "exit": "Close when done"
+  },
+  {
+    "id": "frs-m-01",
+    "stage": "fresh",
+    "tone": "monk",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Fresh. Mindful use.",
+    "vars": [],
+    "exit": "Close when done"
+  },
+  {
+    "id": "frs-r-02",
+    "stage": "fresh",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Abhi fresh hai 🥬 — kaam nipta aur nikal le.",
+    "vars": [],
+    "exit": "Close when done"
+  },
+
+  {
+    "id": "exp-r-01",
+    "stage": "excuse_prompt",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "What's the mission? (Be honest, I'll remember. 👀)",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "exp-r-02",
+    "stage": "excuse_prompt",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Why do you need {site} right now?",
+    "vars": ["site"],
+    "exit": "Close tab"
+  },
+  {
+    "id": "exp-r-03",
+    "stage": "excuse_prompt",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Sach bata, {site} pe kya kaam hai?",
+    "vars": ["site"],
+    "exit": "Close tab"
+  },
+  {
+    "id": "exp-g-01",
+    "stage": "excuse_prompt",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Quick intention check: what are you hopping onto {site} for?",
+    "vars": ["site"],
+    "exit": "Close tab"
+  },
+  {
+    "id": "exp-m-01",
+    "stage": "excuse_prompt",
+    "tone": "monk",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "State your intention for {site}.",
+    "vars": ["site"],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "exr-r-01",
+    "stage": "excuse_reject",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Nice try, 'aaaaaaaa' is not a mission. 😌",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "exr-r-02",
+    "stage": "excuse_reject",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "That's three letters, not a reason. Convince me.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "exr-r-03",
+    "stage": "excuse_reject",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Almost! Give me a real sentence and I'll let you in.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "exr-r-04",
+    "stage": "excuse_reject",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Keyboard pe haath mat maaro, asli reason likho.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "exa-r-01",
+    "stage": "excuse_accept",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Cool. {mins} minutes. Timer's on, and I'm watching. 👀",
+    "vars": ["mins"],
+    "exit": "Close when timer ends"
+  },
+  {
+    "id": "exa-r-02",
+    "stage": "excuse_accept",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Noted. Saved to your Hall of Excuses. 🪞",
+    "vars": [],
+    "exit": "Close when done"
+  },
+  {
+    "id": "exa-r-03",
+    "stage": "excuse_accept",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Fine. But I'm judging the pasta.",
+    "vars": [],
+    "exit": "Close when done"
+  },
+  {
+    "id": "exa-r-04",
+    "stage": "excuse_accept",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Theek hai, {mins} minute. Dhyan rakhna, main dekh raha hoon.",
+    "vars": ["mins"],
+    "exit": "Close when done"
+  },
+
+  {
+    "id": "exe-r-01",
+    "stage": "excuse_extend",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Want 5 more minutes? Convince me.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "exe-r-02",
+    "stage": "excuse_extend",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Second request. This one needs a better story.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "exe-r-03",
+    "stage": "excuse_extend",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Third time today. Your excuse library is getting a good workout.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "exe-r-04",
+    "stage": "excuse_extend",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Phir se 5 minute? Is baar thoda solid bahana chahiye.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "pos-a-01",
+    "stage": "positive",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Clean day. {mins} min saved. Today you had a life. 🌱",
+    "vars": ["mins"],
+    "exit": "Share your clean receipt"
+  },
+  {
+    "id": "pos-a-02",
+    "stage": "positive",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "You closed the tab at 100%. That's actual self-control, not a vibe.",
+    "vars": [],
+    "exit": "Enjoy your time back"
+  },
+  {
+    "id": "pos-a-03",
+    "stage": "positive",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Streak: {n} days under budget. The algorithm is quietly furious.",
+    "vars": ["n"],
+    "exit": "Keep the streak"
+  },
+  {
+    "id": "pos-a-04",
+    "stage": "positive",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "You reclaimed {hours} hours this week. That's a whole movie, a long walk, or a nap you deserved.",
+    "vars": ["hours"],
+    "exit": "Go enjoy it"
+  },
+  {
+    "id": "pos-a-05",
+    "stage": "positive",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Your thumb took the day off. Respect.",
+    "vars": [],
+    "exit": "Rest easy"
+  },
+  {
+    "id": "pos-a-06",
+    "stage": "positive",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Rotty perked all the way up today. Zero compost, pure focus. 🍌✨",
+    "vars": [],
+    "exit": "Share flex on LinkedIn"
+  },
+  {
+    "id": "pos-a-07",
+    "stage": "positive",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "You won back {mins} minutes from the feed. That's real deep-work momentum.",
+    "vars": ["mins"],
+    "exit": "Back to building"
+  },
+  {
+    "id": "pos-a-08",
+    "stage": "positive",
+    "tone": "any",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Aaj sab control mein raha. Proud of you, boss. 💪",
+    "vars": [],
+    "exit": "Chai pee aur chill kar"
+  },
+  {
+    "id": "pos-a-09",
+    "stage": "positive",
+    "tone": "any",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Clean day, boss! {mins} minute bachaye aaj. Algorithm hairaan hai.",
+    "vars": ["mins"],
+    "exit": "Share your win"
+  },
+  {
+    "id": "pos-a-10",
+    "stage": "positive",
+    "tone": "any",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "{n} din ka streak! Thumb ne aaj chutti li hai. 🌱",
+    "vars": ["n"],
+    "exit": "Keep going"
+  },
+
+  {
+    "id": "spc-a-01",
+    "stage": "special",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "One reel from a friend? Allowed. No feed, no autoplay, no suggestions. Enjoy.",
+    "vars": [],
+    "exit": "Reply to your friend & close"
+  },
+  {
+    "id": "spc-a-02",
+    "stage": "special",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Watch it, laugh, reply. Then back to your life.",
+    "vars": [],
+    "exit": "Close tab after reply"
+  },
+  {
+    "id": "spc-a-03",
+    "stage": "special",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Emergency pass used. Hope it's a real one. 🫡",
+    "vars": [],
+    "exit": "Close when finished"
+  },
+  {
+    "id": "spc-a-04",
+    "stage": "special",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Cooling off… 60 seconds. If you still want out after this, fine.",
+    "vars": [],
+    "exit": "Keep tab open or cancel"
+  },
+  {
+    "id": "spc-a-05",
+    "stage": "special",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Still want to turn me off? Bold. Keep this tab open.",
+    "vars": [],
+    "exit": "Cancel cooldown"
+  },
+  {
+    "id": "spc-a-06",
+    "stage": "special",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Your week: {hours}h on {site}. Top excuse: '{excuse}'. Bold of you. 🧾",
+    "vars": ["hours", "site", "excuse"],
+    "exit": "Review your week"
+  },
+  {
+    "id": "spc-a-07",
+    "stage": "special",
+    "tone": "any",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Dost ki bheji hui ek reel? Allowed hai. Feed nahi, sirf wahi reel.",
+    "vars": [],
+    "exit": "Reply karke band kar"
+  },
+
+  {
+    "id": "chk-r-13",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "evening",
+    "text": "Evening check-in: {mins}m on {site}. Did you actually want to spend tonight here?",
+    "vars": ["mins", "site"],
+    "exit": "Text a friend"
+  },
+  {
+    "id": "chk-r-14",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "morning",
+    "text": "Morning scroll already? {site} can wait until coffee happens first.",
+    "vars": ["site"],
+    "exit": "Make coffee or chai"
+  },
+  {
+    "id": "chk-r-15",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "late_night",
+    "text": "Late-night {site} check-in: {reels} reels won't tuck you in.",
+    "vars": ["site", "reels"],
+    "exit": "Close tab & rest"
+  },
+  {
+    "id": "chk-r-16",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Quick math: {reels} reels watched, maybe 1 remembered.",
+    "vars": ["reels"],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "chk-r-17",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "The swipe reflex is undefeated unless you put the mouse down.",
+    "vars": [],
+    "exit": "Stand up & stretch"
+  },
+  {
+    "id": "chk-r-18",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "You opened {site} for 30 seconds. That was {mins} minutes ago.",
+    "vars": ["site", "mins"],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "chk-r-19",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "work",
+    "text": "Kaam ke beech mein {site}? Boss nahi dekh raha, par main dekh raha hoon. 👀",
+    "vars": ["site"],
+    "exit": "Work tab pe wapas jaa"
+  },
+  {
+    "id": "chk-r-20",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "evening",
+    "text": "Shaam ho gayi, {mins} min screen pe gaya. Bahar hawa kha le thodi.",
+    "vars": ["mins"],
+    "exit": "Take a walk"
+  },
+
+  {
+    "id": "mid-r-16",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "At {metres}m scrolled, your finger is basically training for a half-marathon.",
+    "vars": ["metres"],
+    "exit": "Take a walk"
+  },
+  {
+    "id": "mid-r-17",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "The recommendation model knows your mood better than your calendar does.",
+    "vars": [],
+    "exit": "Check your calendar"
+  },
+  {
+    "id": "mid-r-18",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "work",
+    "text": "Plot twist: your actual task only takes 15 minutes once you close {site}.",
+    "vars": ["site"],
+    "exit": "Start a 15-min timer"
+  },
+  {
+    "id": "mid-r-19",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "evening",
+    "text": "{mins} mins tonight. Call someone you haven't talked to in a week instead.",
+    "vars": ["mins"],
+    "exit": "Call or text a friend"
+  },
+  {
+    "id": "mid-r-20",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Infinite scroll was invented to remove stopping cues. Consider this your stopping cue.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "mid-r-21",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "{reels} reels ho gaye. Ek bhi skill upgrade hui? Chalo chai peete hain.",
+    "vars": ["reels"],
+    "exit": "Take a chai break"
+  },
+  {
+    "id": "mid-r-22",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "work",
+    "text": "Deadline kahin kone mein ro rahi hogi. {site} band kar de.",
+    "vars": ["site"],
+    "exit": "Back to work"
+  },
+  {
+    "id": "mid-r-23",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "late_night",
+    "text": "Raat ho gayi hai, reels kal bhi wahin milengi. Sone ka time hai.",
+    "vars": [],
+    "exit": "Close tab & sleep"
+  },
+  {
+    "id": "mid-r-24",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "You've scrolled past {landmark} worth of pixels. Real daylight hits different.",
+    "vars": ["landmark"],
+    "exit": "Step outside"
+  },
+  {
+    "id": "mid-r-25",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Three more videos won't give you the closure you're looking for.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+
+  {
+    "id": "wlt-r-07",
+    "stage": "wilting",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Welcome to grayscale era. Even the memes look like 1920s tax filings.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "wlt-r-08",
+    "stage": "wilting",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "60%+ budget spent. The colour is leaving so your evening doesn't.",
+    "vars": [],
+    "exit": "Take a walk"
+  },
+  {
+    "id": "wlt-r-09",
+    "stage": "wilting",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Black and white cinema ban gaya hai {site}. Ab bas end credits chalao.",
+    "vars": ["site"],
+    "exit": "Tab band kar"
+  },
+  {
+    "id": "wlt-g-03",
+    "stage": "wilting",
+    "tone": "gentle",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Rang thoda kam ho raha hai 🥀 — break lene ka pyara sa signal hai.",
+    "vars": [],
+    "exit": "Stretch & hydrate"
+  },
+  {
+    "id": "wlt-n-02",
+    "stage": "wilting",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Colour drain active. The candy-coated trap just lost its paint.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "wlt-m-02",
+    "stage": "wilting",
+    "tone": "monk",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Rang kam, shanti zyada. 60% budget ho gaya.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "brn-r-07",
+    "stage": "brown",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "85%+ budget used. Every extra swipe now carries emotional tax.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "brn-r-08",
+    "stage": "brown",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Even the banana is getting spots. 🍌 Finish up and save the last 10%.",
+    "vars": [],
+    "exit": "Text one friend"
+  },
+  {
+    "id": "brn-r-09",
+    "stage": "brown",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Ab scroll slow hoga. Algorithm ko bhi thoda traffic jam milna chahiye.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "brn-g-03",
+    "stage": "brown",
+    "tone": "gentle",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Bas 15% bacha hai. Aaram se wrap up kar lete hain. 🌿",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "brn-n-02",
+    "stage": "brown",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "85% burned. We slowed the scroll so your brain can catch up and hit close.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "brn-m-02",
+    "stage": "brown",
+    "tone": "monk",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "85% poora. Dheere rukein, tab band karein.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "rot-r-07",
+    "stage": "rotten",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "100% Rotten 🧟 — {mins}m in and the feed is officially overripe.",
+    "vars": ["mins"],
+    "exit": "Close tab"
+  },
+  {
+    "id": "rot-r-08",
+    "stage": "rotten",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "You hit 100%. Close the tab while your afternoon still has a pulse.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "rot-r-09",
+    "stage": "rotten",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "100% ho gaya boss. Ab yeh banana milkshake bhi nahi ban sakta. 🧟",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "rot-g-05",
+    "stage": "rotten",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Budget complete 🌱 Closing now is a small win you'll feel good about.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "rot-n-05",
+    "stage": "rotten",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "100% spent on {site}. Every extra minute from here is borrowed from tomorrow.",
+    "vars": ["site"],
+    "exit": "Close tab"
+  },
+  {
+    "id": "rot-m-03",
+    "stage": "rotten",
+    "tone": "monk",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Samay poora. Tab band karein.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "cmp-r-04",
+    "stage": "compost",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Third act on {site}. Compost tier unlocked — go touch literal soil. 🪦",
+    "vars": ["site"],
+    "exit": "Step outside"
+  },
+  {
+    "id": "cmp-g-02",
+    "stage": "compost",
+    "tone": "gentle",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Kaafi extensions ho gaye aaj. Chalo ab real world mein wapas chalte hain.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "cmp-n-02",
+    "stage": "compost",
+    "tone": "nomercy",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Compost mode 🪦 — ab extension bhi sharma raha hai. Tab band kar.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "mid-g-11",
+    "stage": "mid",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "after_1am",
+    "text": "It's past 1 AM ({hour}). Be kind to tomorrow's energy and call it a night.",
+    "vars": ["hour"],
+    "exit": "Close tab & sleep"
+  },
+  {
+    "id": "mid-g-12",
+    "stage": "mid",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "after_1am",
+    "text": "Quiet hours ({hour}). Nothing on {site} beats actual sleep right now.",
+    "vars": ["hour", "site"],
+    "exit": "Rest up"
+  },
+  {
+    "id": "mid-g-13",
+    "stage": "mid",
+    "tone": "gentle",
+    "lang": "hinglish",
+    "timeOfDay": "after_1am",
+    "text": "{hour} baj rahe hain. Kal subah khud ko thank you bologe agar abhi so gaye.",
+    "vars": ["hour"],
+    "exit": "So ja, dost"
+  },
+  {
+    "id": "chk-g-09",
+    "stage": "checkin",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "after_1am",
+    "text": "Late hour check-in ({hour}): ready to let the screen go for tonight?",
+    "vars": ["hour"],
+    "exit": "Close tab & rest"
+  },
+  {
+    "id": "chk-g-10",
+    "stage": "checkin",
+    "tone": "gentle",
+    "lang": "hinglish",
+    "timeOfDay": "after_1am",
+    "text": "Raat ke {hour} baj gaye — ab phone/laptop side rakhne ka time hai.",
+    "vars": ["hour"],
+    "exit": "Goodnight"
+  },
+
+  {
+    "id": "pos-a-11",
+    "stage": "positive",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Zero extensions used today. You ran the browser, not the other way around.",
+    "vars": [],
+    "exit": "Share your clean day"
+  },
+  {
+    "id": "pos-a-12",
+    "stage": "positive",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "{hours} hours reclaimed this week — enough for a real hobby or dinner with friends.",
+    "vars": ["hours"],
+    "exit": "Plan something fun"
+  },
+  {
+    "id": "pos-a-13",
+    "stage": "positive",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Under budget {n} days in a row. Calm attention looks good on you.",
+    "vars": ["n"],
+    "exit": "Keep going"
+  },
+  {
+    "id": "pos-a-14",
+    "stage": "positive",
+    "tone": "any",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Ek bhi override nahi maanga aaj! Solid self-control, boss. 🌱",
+    "vars": [],
+    "exit": "Enjoy your evening"
+  },
+  {
+    "id": "pos-a-15",
+    "stage": "positive",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "You saved {mins} min today by catching the loop early. Quietly huge.",
+    "vars": ["mins"],
+    "exit": "Back to what matters"
+  },
+
+  {
+    "id": "exp-g-02",
+    "stage": "excuse_prompt",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Pause for 5 seconds — what brings you to {site} right now?",
+    "vars": ["site"],
+    "exit": "Close tab"
+  },
+  {
+    "id": "exp-n-01",
+    "stage": "excuse_prompt",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "State the exact mission for {site}. No vague vibes.",
+    "vars": ["site"],
+    "exit": "Close tab"
+  },
+  {
+    "id": "exr-g-01",
+    "stage": "excuse_reject",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Give me a quick 3-word reason so this stays intentional.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "exa-g-01",
+    "stage": "excuse_accept",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Got it. {mins} mindful minutes on the clock — take care when done.",
+    "vars": ["mins"],
+    "exit": "Close when done"
+  },
+  {
+    "id": "exe-g-01",
+    "stage": "excuse_extend",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Need 5 more minutes? Share what you still need to finish.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+
+  {
+    "id": "spc-a-08",
+    "stage": "special",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Sorry to see you go. What annoyed you? (Takes 10 seconds. Helps the next person.)",
+    "vars": [],
+    "exit": "Try gentler mode instead"
+  },
+  {
+    "id": "spc-a-09",
+    "stage": "special",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Note: ScrollRot is a focus utility, not a medical or diagnostic tool.",
+    "vars": [],
+    "exit": "Settings"
+  },
+  {
+    "id": "spc-a-10",
+    "stage": "special",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "work",
+    "text": "Exam or placement sprint? Put the feed on pause — your future self is rooting for you.",
+    "vars": [],
+    "exit": "Back to prep"
+  },
+
+  {
+    "id": "chk-r-21",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Half of {site} is people reacting to other people reacting. Close tab and live your own plot.",
+    "vars": ["site"],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "chk-r-22",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Your attention is the product. Don't give it away on clearance.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "chk-r-23",
+    "stage": "checkin",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Ek aur video dekhne se koi naya twist nahi aayega, trust me.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "mid-r-26",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "{mins} min on {site} and your coffee/chai is definitely room temperature now.",
+    "vars": ["mins", "site"],
+    "exit": "Go reheat or take a walk"
+  },
+  {
+    "id": "mid-r-27",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "You've scrolled {metres}m. At least stand up and claim the step count.",
+    "vars": ["metres"],
+    "exit": "Stand up & stretch"
+  },
+  {
+    "id": "mid-r-28",
+    "stage": "mid",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "{mins} minute mein ek dhang ka gaana sun lete, ya dost ko call kar lete.",
+    "vars": ["mins"],
+    "exit": "Call a friend"
+  },
+  {
+    "id": "wlt-r-10",
+    "stage": "wilting",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "The colour budget ran out before your curiosity did. Funny how that works.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "brn-r-10",
+    "stage": "brown",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "85% rot: scrolling through molasses so your brain gets a word in edgewise.",
+    "vars": [],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "rot-r-10",
+    "stage": "rotten",
+    "tone": "roast",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "100% reached. The algorithm says 'one more'; Rotty says 'touch grass'.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "rot-r-11",
+    "stage": "rotten",
+    "tone": "roast",
+    "lang": "hinglish",
+    "timeOfDay": "any",
+    "text": "Chalo bhai, aaj ka quota full. Ab real life mein kuch interesting karte hain.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "chk-g-11",
+    "stage": "checkin",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "evening",
+    "text": "Evening unwind check: is {site} actually relaxing you right now?",
+    "vars": ["site"],
+    "exit": "Try a calm walk or music"
+  },
+  {
+    "id": "mid-g-14",
+    "stage": "mid",
+    "tone": "gentle",
+    "lang": "en",
+    "timeOfDay": "work",
+    "text": "Midday reset: {mins}m passed. Pick one tiny 5-minute win on your real task.",
+    "vars": ["mins"],
+    "exit": "Switch to your main tab"
+  },
+  {
+    "id": "mid-n-05",
+    "stage": "mid",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "{reels} clips watched. Name three of them without looking. Exactly.",
+    "vars": ["reels"],
+    "exit": "Close the tab"
+  },
+  {
+    "id": "rot-n-06",
+    "stage": "rotten",
+    "tone": "nomercy",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Zero budget remaining. Close the tab and salvage the next hour.",
+    "vars": [],
+    "exit": "Close tab"
+  },
+  {
+    "id": "pos-a-16",
+    "stage": "positive",
+    "tone": "any",
+    "lang": "en",
+    "timeOfDay": "any",
+    "text": "Reclaimed {hours}h this week. That's a whole side project sprint or proper sleep.",
+    "vars": ["hours"],
+    "exit": "Celebrate offline"
+  }
+]

@@ -1,0 +1,12 @@
+node_modules/
+.turbo/
+.next/
+.output/
+.wxt/
+dist/
+coverage/
+*.tsbuildinfo
+.env
+.env*.local
+.DS_Store
+Thumbs.db
